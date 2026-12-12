@@ -67,7 +67,7 @@ describe("game screens", () => {
     const player = { data: CHARACTERS[0], hp: 50, maxHp: 100, bestCombo: 1 };
     const opponent = { data: CHARACTERS[1], hp: 0, maxHp: 100 };
     ui.handleGameEnd("VICTORY", player, opponent, 10);
-    expect(document.querySelector("#result-char").textContent).toContain("Blaze Warrior wins");
+    expect(document.querySelector("#result-char").textContent).toContain("Android Bot wins");
     expect(byId("match-combo").textContent).toBe("1 hit");
     expect(byId("personal-combo").textContent).toBe("1 hit");
     expect(state.data.highScores).toHaveLength(1);
@@ -151,8 +151,8 @@ describe("game screens", () => {
 
     ui.showScreen("leaderboard");
     expect(byId("leaderboard-content").textContent).toContain("first score");
-    loadExternalSave({ highScores: [{ name: "Shadow Ninja", score: 2500, date: "2025-01-01" }] });
-    expect(byId("leaderboard-content").textContent).toContain("Shadow Ninja");
+    loadExternalSave({ highScores: [{ name: "Chrome Dino", score: 2500, date: "2025-01-01" }] });
+    expect(byId("leaderboard-content").textContent).toContain("Chrome Dino");
 
     ui.showScreen("character-select");
     byId("fighter-shadow").focus();
@@ -310,7 +310,7 @@ describe("game screens", () => {
 
   it.each([
     ["DRAW", 0, "tied", 500],
-    ["DEFEAT", 0, "Shadow Ninja wins", 500],
+    ["DEFEAT", 0, "Chrome Dino wins", 500],
     ["SURVIVAL_END", 1, "cleared 1 wave.", 3000],
     ["SURVIVAL_END", 2, "cleared 2 waves.", 5500],
   ])("records %s with %i cleared waves", (result, kills, text, score) => {
