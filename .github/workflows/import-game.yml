@@ -1,0 +1,22 @@
+name: Import Anime Legends
+on:
+  push:
+    paths:
+      - '.github/workflows/import-game.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy source
+        run: |
+          git clone --depth 1 https://github.com/AunMohammad254/anime-legends.git /tmp/anime-legends
+          rsync -a --exclude=.git /tmp/anime-legends/ ./
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet || git commit -m "Import Anime Legends source and assets"
+          git push origin HEAD:main
