@@ -16,6 +16,23 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci
+      - name: Dependency security report
+        run: |
+          npm audit --json > audit.json || true
+          npm audit || true
       - run: npm run build
       - run: npm run test -- --run
       - run: npm run test:dist
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-reports
+          path: |
+            audit.json
+            playwright-report/
+            test-results/
+      - name: Security release gate
+        if: always()
+        run: npm audit --audit-level=high
