@@ -846,3 +846,10 @@ h1, h2, .result-title, .matchup strong, .matchup em, #round-text, #combo-counter
     animation-duration: .75s !important;
   }
 }
+
+/* DevFest skyline, behind the original physics layers. */
+#arena .layer-1{background:linear-gradient(180deg,#081329,#152b49 65%,#40304b)}
+#arena .layer-2{background:url('./media/karachi-arena.svg') center bottom 25% / auto 72% repeat-x;clip-path:none;opacity:.85}
+#arena .layer-3{opacity:.25}
+#arena .ground{border-top:2px solid #4285f4}
+.btn{background:#4285f4;color:#fff}.btn:hover{background:#3367d6;color:#fff}

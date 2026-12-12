@@ -2,9 +2,9 @@
 
 Unofficial fan-made browser fighting game for DevFest Karachi 2026. Based on the existing [Anime Legends engine](https://github.com/AunMohammad254/anime-legends) by Aun Abbas. Mascot-inspired redesign; not endorsed by Google. Existing game engine predates the contest.
 
-Google Legends is a single-player arcade fighting game by Aun Abbas. Start as Android Bot, face a CPU rival, and earn Spirit Shards to unlock the other nine elemental fighters. Play with a keyboard or touchscreen in a modern browser. [Play on Netlify](https://anime-legends-by-aun-abbas.netlify.app/)
+Google Legends is a single-player arcade fighting game by Aun Abbas. Start as Android Bot, face a CPU rival, and earn Spirit Shards to unlock the other nine elemental fighters. Play with a keyboard or touchscreen in a modern browser. [Play on Vercel](https://google-legends.vercel.app/)
 
-![Google Legends cover art](media/arena-cover.webp)
+![Google Legends cover art](media/devfest-cover.svg)
 
 ## How to play
 
@@ -58,7 +58,7 @@ Use Node.js 24.15 or a later 24.x release, with its bundled npm. The repository 
 
 ```sh
 git clone https://github.com/AunMohammad254/google-legends.git
-cd anime-legends
+cd google-legends
 npm ci
 npm run dev
 ```
@@ -82,7 +82,7 @@ The browser suite starts Vite's preview server on port 4173 and exercises the bu
 
 GitHub Actions runs the unit suite and builds the game on Linux and Windows. Both runners check that each built page, its links, and its local assets resolve under a deployment subdirectory. The browser jobs use the same Linux build for keyboard and touch playthroughs, a timed knockout, pausing and restarting, shopping, cross-tab saves, blocked storage, and menu navigation.
 
-The Linux unit suite requires 100% line, statement, branch, and function coverage for each measured application JavaScript file. Open **unit-coverage** on the workflow run to inspect the V8 report. A failed browser job provides a **browser-failures** artifact for its engine with an HTML report, traces, and screenshots. Once all jobs pass, **anime-legends-dist** contains the build that the browsers tested. Checks run on pull requests, pushes to `main`, and manual runs. [Release checks](.github/workflows/check.yml)
+The Linux unit suite requires 100% line, statement, branch, and function coverage for each measured application JavaScript file. Open **unit-coverage** on the workflow run to inspect the V8 report. A failed browser job provides a **browser-failures** artifact for its engine with an HTML report, traces, and screenshots. Once all jobs pass, **anime-legends-dist** contains the build that the browsers tested. Checks run on pull requests, pushes to `main`, and manual runs. [Release checks](.github/workflows/import-game.yml)
 
 ## Deploy to Netlify
 

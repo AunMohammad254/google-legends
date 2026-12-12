@@ -17,7 +17,7 @@ test("a player with browser storage blocked can finish a match and see this sess
   await expect(page.getByRole("status")).toContainText("Scores and purchases last for this session.");
   await page.getByRole("button", { name: "Main menu" }).click();
   await page.getByRole("button", { name: "Leaderboard" }).click();
-  await expect(page.getByRole("cell", { name: "Blaze Warrior" })).toBeVisible();
+  await expect(page.getByRole("cell", { name: "Android Bot" })).toBeVisible();
   await page.reload();
   await page.getByRole("button", { name: "Leaderboard" }).click();
   await expect(page.locator("#leaderboard-content")).toHaveText("Finish a match to record your first score.");

@@ -84,7 +84,7 @@ test("a new player can fight, pause, finish survival and find the result after r
   await page.reload();
   await page.getByRole("button", { name: "Leaderboard" }).click();
   await expect(page.locator("#leaderboard-content tbody tr")).toHaveCount(1);
-  await expect(page.locator("#leaderboard-content tbody")).toContainText("Blaze Warrior");
+  await expect(page.locator("#leaderboard-content tbody")).toContainText("Android Bot");
 });
 
 test("a returning player can buy a fighter and boost, then use both after reload", async ({ page }) => {
@@ -105,6 +105,6 @@ test("a returning player can buy a fighter and boost, then use both after reload
   await page.getByRole("button", { name: "Choose fighter" }).click();
   await page.locator("#fighter-shadow").click();
   await page.locator("#fight-btn").click();
-  await expect(page.locator("#p1-name")).toHaveText("Shadow Ninja");
+  await expect(page.locator("#p1-name")).toHaveText("Chrome Dino");
   await expect(page.locator("#p1-orbs")).toHaveAttribute("aria-label", "2 of 4 power orbs");
 });

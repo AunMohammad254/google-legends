@@ -2,7 +2,7 @@ import { test, expect } from "./fixtures.js";
 
 test("the public page explains the controls and opens the game at every screen size", async ({ page, isMobile }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Anime Legends", level: 1 })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Google Legends", level: 1 })).toBeVisible();
   const launch = page.getByRole("link", { name: "Enter the arena" });
   await expect(launch).toBeVisible();
   await expect.poll(() => page.locator(".hero-art img").evaluate((image) => image.naturalWidth)).toBeGreaterThan(0);
@@ -30,11 +30,11 @@ test("the public page explains the controls and opens the game at every screen s
 
 test("the preview delivers the match video and closes cleanly", async ({ page, request, isMobile }) => {
   await page.goto("/");
-  const watch = page.getByRole("button", { name: "Watch gameplay" });
+  const watch = page.getByRole("button", { name: "Watch original engine demo" });
   if (isMobile) await watch.tap();
   else await watch.press("Enter");
 
-  const preview = page.getByRole("dialog", { name: "Gameplay preview" });
+  const preview = page.getByRole("dialog", { name: "Original engine demo" });
   await expect(preview).toBeVisible();
   const video = page.locator("video");
   await expect(video).toHaveJSProperty("controls", true);
@@ -84,5 +84,5 @@ test("the title menu opens help and returns focus after navigating screens", asy
     await expect(back).toBeFocused();
     await page.keyboard.press("Enter");
   }
-  await expect(page.getByRole("heading", { name: /Anime\s*Legends/i })).toBeFocused();
+  await expect(page.getByRole("heading", { name: /Google\s*Legends/i })).toBeFocused();
 });

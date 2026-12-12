@@ -189,3 +189,16 @@
 .fighter-inner.fighter-terra .s-head{background:#fbbc04;border-radius:50% 5% 50% 50%;transform:rotate(-12deg)}
 .fighter-inner.fighter-terra .s-head::before{display:none}
 .fighter-inner.fighter-terra .s-body{background:linear-gradient(135deg,#ea4335,#fbbc04);border-radius:50% 10% 40% 40%}
+
+/* Individual mascot silhouettes; animated joints remain unchanged. */
+.fighter-inner.fighter-blaze .s-head{left:20px;width:60px;height:37px;top:4px;border-radius:60px 60px 3px 3px;background:#34a853}
+.fighter-inner.fighter-blaze .s-head::after{left:15px;box-shadow:24px 0 #fff}
+.fighter-inner.fighter-blaze .s-body{left:20px;width:60px;background:#34a853;border-radius:4px 4px 15px 15px}
+.fighter-inner.fighter-shadow .s-head{background:#8795a6;border-radius:0;clip-path:polygon(0 0,100% 0,100% 70%,55% 70%,55% 100%,0 100%)}
+.fighter-inner.fighter-shadow .s-body{background:#8795a6;clip-path:polygon(0 30%,25% 50%,40% 0,100% 0,100% 100%,35% 100%)}
+.fighter-inner.fighter-shadow :is(.s-leg-l,.s-leg-r,.s-arm-l,.s-arm-r,.s-forearm,.s-forearm::after){background:#8795a6;border-radius:2px}
+.fighter-inner.fighter-storm .s-head::after{background:#101828;box-shadow:18px 0 #101828}
+.fighter-inner.fighter-storm :is(.s-arm-l,.s-arm-r){border-radius:80% 20% 70% 30%;background:#137ac1}
+.fighter-inner.fighter-terra .s-body{clip-path:polygon(20% 20%,45% 0,50% 25%,72% 5%,100% 65%,75% 100%,20% 100%,0 65%)}
+.fighter-inner.fighter-soul .s-head{background:linear-gradient(135deg,#4285f4,#ae8bfa,#f49edb);clip-path:polygon(50% 0,65% 35%,100% 50%,65% 65%,50% 100%,35% 65%,0 50%,35% 35%)}
+.fighter-inner.fighter-soul .s-head::before{display:none}
