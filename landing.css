@@ -256,3 +256,21 @@ footer small { white-space: normal; margin: 0; flex: 1 1 100%; overflow-wrap: an
   .nav-play { white-space: nowrap; }
   .dialog-header h2 { font-size: 1.35rem; }
 }
+
+/* Keep the preview close control inside the dialog on narrow screens. */
+.dialog-header { display:grid; grid-template-columns:minmax(0,1fr) 44px; align-items:center; }
+.dialog-header h2 { min-width:0; overflow-wrap:anywhere; }
+.dialog-header form { margin:0; width:44px; height:44px; }
+.dialog-header .close { display:grid; place-items:center; width:44px; height:44px; padding:0; position:relative; z-index:1; touch-action:manipulation; }
+@media(max-width:760px){
+  .hero-inner,.guide-inner{grid-template-columns:minmax(0,1fr)}
+  .hero-art,.hero-copy,.guide-heading,table{min-width:0;max-width:100%}
+  .hero-art{margin-inline:0}
+  .masthead-inner{flex-wrap:wrap;padding-block:.65rem}
+  .brand{min-width:0;white-space:normal}
+  footer.wrap{flex-wrap:wrap;justify-content:flex-start}
+  footer small{white-space:normal;overflow-wrap:anywhere;max-width:100%;flex-basis:100%;margin:0}
+  h1{font-size:clamp(2.8rem,11vw,6rem);overflow-wrap:anywhere}
+  table{table-layout:fixed;overflow-wrap:anywhere}
+  kbd{display:inline-block}
+}
