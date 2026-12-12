@@ -6,9 +6,9 @@
 export const CHARACTERS = [
   {
     id: "blaze",
-    name: "Blaze Warrior",
+    name: "Android Bot",
     element: "Fire",
-    color: "#f97316",
+    color: "#34a853",
     atk: 9,
     spd: 6,
     def: 5,
@@ -19,9 +19,9 @@ export const CHARACTERS = [
   },
   {
     id: "shadow",
-    name: "Shadow Ninja",
+    name: "Chrome Dino",
     element: "Dark",
-    color: "#7c3aed",
+    color: "#ea4335",
     atk: 7,
     spd: 10,
     def: 4,
@@ -32,9 +32,9 @@ export const CHARACTERS = [
   },
   {
     id: "storm",
-    name: "Storm Fighter",
+    name: "Flutter Dash",
     element: "Lightning",
-    color: "#22d3ee",
+    color: "#4285f4",
     atk: 8,
     spd: 7,
     def: 8,
@@ -45,7 +45,7 @@ export const CHARACTERS = [
   },
   {
     id: "frost",
-    name: "Frost Knight",
+    name: "Cloud Guardian",
     element: "Ice",
     color: "#3b82f6",
     atk: 6,
@@ -58,9 +58,9 @@ export const CHARACTERS = [
   },
   {
     id: "terra",
-    name: "Terra Golem",
+    name: "Firebase Flame",
     element: "Earth",
-    color: "#16a34a",
+    color: "#fbbc04",
     atk: 8,
     spd: 3,
     def: 10,
@@ -71,7 +71,7 @@ export const CHARACTERS = [
   },
   {
     id: "aero",
-    name: "Aero Dancer",
+    name: "Dart Flyer",
     element: "Wind",
     color: "#fef08a",
     atk: 5,
@@ -84,7 +84,7 @@ export const CHARACTERS = [
   },
   {
     id: "iron",
-    name: "Iron Brawler",
+    name: "Pixel Droid",
     element: "Metal",
     color: "#9ca3af",
     atk: 10,
@@ -97,7 +97,7 @@ export const CHARACTERS = [
   },
   {
     id: "venom",
-    name: "Venom Viper",
+    name: "Bug Hunter",
     element: "Poison",
     color: "#d946ef",
     atk: 7,
@@ -110,7 +110,7 @@ export const CHARACTERS = [
   },
   {
     id: "aqua",
-    name: "Aqua Siren",
+    name: "Gopher",
     element: "Water",
     color: "#0ea5e9",
     atk: 6,
@@ -123,7 +123,7 @@ export const CHARACTERS = [
   },
   {
     id: "soul",
-    name: "Soul Reaper",
+    name: "Gemini Spark",
     element: "Spirit",
     color: "#fb7185",
     atk: 9,
@@ -172,7 +172,7 @@ export const WEAPONS = [
   {
     id: "gauntlet",
     icon: "⚡",
-    color: "#22d3ee",
+    color: "#4285f4",
     dur: 12,
     hits: 999,
     name: "THUNDER GAUNTLET",

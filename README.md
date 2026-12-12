@@ -1,8 +1,10 @@
-# Anime Legends
+# Google Legends — DevFest Arena
 
-Anime Legends is a single-player arcade fighting game by Aun Abbas. Start as Blaze Warrior, face a CPU rival, and earn Spirit Shards to unlock the other nine elemental fighters. Play with a keyboard or touchscreen in a modern browser. [Play on Netlify](https://anime-legends-by-aun-abbas.netlify.app/)
+Unofficial fan-made browser fighting game for DevFest Karachi 2026. Based on the existing [Anime Legends engine](https://github.com/AunMohammad254/anime-legends) by Aun Abbas. Mascot-inspired redesign; not endorsed by Google. Existing game engine predates the contest.
 
-![Anime Legends cover art](media/arena-cover.webp)
+Google Legends is a single-player arcade fighting game by Aun Abbas. Start as Android Bot, face a CPU rival, and earn Spirit Shards to unlock the other nine elemental fighters. Play with a keyboard or touchscreen in a modern browser. [Play on Netlify](https://anime-legends-by-aun-abbas.netlify.app/)
+
+![Google Legends cover art](media/arena-cover.webp)
 
 ## How to play
 
@@ -33,16 +35,16 @@ Land another unblocked punch within 1.5 seconds of combat time to keep your comb
 
 | Fighter | Element | Special | Ultimate |
 | --- | --- | --- | --- |
-| Blaze Warrior | Fire | Inferno Burst | Solar Flare |
-| Shadow Ninja | Dark | Shadow Step | Thousand Shadows |
-| Storm Fighter | Lightning | Thunder Crash | Divine Lightning |
-| Frost Knight | Ice | Ice Spike | Glacial Zero |
-| Terra Golem | Earth | Rock Smash | Earthquake |
-| Aero Dancer | Wind | Gale Blade | Tornado Strike |
-| Iron Brawler | Metal | Steel Punch | Meteor Crater |
-| Venom Viper | Poison | Toxic Fang | Venomous Cloud |
-| Aqua Siren | Water | Water Whip | Tsunami Surge |
-| Soul Reaper | Spirit | Phantom Scythe | Soul Harvest |
+| Android Bot | Fire | Inferno Burst | Solar Flare |
+| Chrome Dino | Dark | Shadow Step | Thousand Shadows |
+| Flutter Dash | Lightning | Thunder Crash | Divine Lightning |
+| Cloud Guardian | Ice | Ice Spike | Glacial Zero |
+| Firebase Flame | Earth | Rock Smash | Earthquake |
+| Dart Flyer | Wind | Gale Blade | Tornado Strike |
+| Pixel Droid | Metal | Steel Punch | Meteor Crater |
+| Bug Hunter | Poison | Toxic Fang | Venomous Cloud |
+| Gopher | Water | Water Whip | Tsunami Surge |
+| Gemini Spark | Spirit | Phantom Scythe | Soul Harvest |
 
 ### Progress and scores
 
@@ -55,7 +57,7 @@ Your browser saves your shards, purchases, equipped items, and ten highest score
 Use Node.js 24.15 or a later 24.x release, with its bundled npm. The repository includes an `.nvmrc` for Node version managers.
 
 ```sh
-git clone https://github.com/AunMohammad254/anime-legends.git
+git clone https://github.com/AunMohammad254/google-legends.git
 cd anime-legends
 npm ci
 npm run dev
@@ -86,7 +88,7 @@ The Linux unit suite requires 100% line, statement, branch, and function coverag
 
 The production build is a static site. It includes the landing page, the game, and their assets. The game runs entirely in the player's browser.
 
-1. In Netlify, open the existing Anime Legends project. For a first deployment, import the GitHub repository into a new project.
+1. In Netlify, open the existing Google Legends project. For a first deployment, import the GitHub repository into a new project.
 2. Set the production branch to `main` and the base directory to the repository root. The repository config sets the build command to `npm run build` and the publish directory to `dist`. Use Node.js 24.15 or a later 24.x release for the build.
 3. Put the tested release on the production branch. Run or approve the production deploy in Netlify according to your project's publishing settings.
 4. Open the deployed home page in a fresh browser session. Choose **Enter the arena**, complete a fight, then reload and check the leaderboard. Use the deployed project's HTTPS URL to share the game.
@@ -106,7 +108,7 @@ If you deploy manually, upload the contents of the verified `dist/` build, inclu
 
 ## Contributing
 
-Fork the repository, create a feature branch, and open a pull request against `main`. Keep changes focused and include the checks you ran. For a gameplay bug, include your browser, device, mode, and steps to reproduce it. [Report a bug](https://github.com/AunMohammad254/anime-legends/issues) · [Contributors](https://github.com/AunMohammad254/anime-legends/graphs/contributors)
+Fork the repository, create a feature branch, and open a pull request against `main`. Keep changes focused and include the checks you ran. For a gameplay bug, include your browser, device, mode, and steps to reproduce it. [Report a bug](https://github.com/AunMohammad254/google-legends/issues) · [Contributors](https://github.com/AunMohammad254/google-legends/graphs/contributors)
 
 Created by **Aun Abbas**. [GitHub](https://github.com/AunMohammad254) · [Twitter](https://twitter.com/AunMohammad254) · [LinkedIn](https://linkedin.com/in/aunmohammad)
 
